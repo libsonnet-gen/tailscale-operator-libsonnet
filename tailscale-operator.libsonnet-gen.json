@@ -1,0 +1,10 @@
+{
+  "description": "tailscale-operator jsonnet library",
+  "groups": "tailscale.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/tailscale/tailscale",
+    "crdPath": "cmd/k8s-operator/deploy/crds",
+    "versionLimit": 4
+  }
+}
